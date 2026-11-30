@@ -143,6 +143,12 @@ class TestRedirect(unittest.TestCase):
         dest = 'https://conference2026.iiif.io/travel-scholarship/'
         self.checkRedirect(url, dest, True, target_code=301)
 
+    def test_paris(self):
+        #  https://iiif.io/event/2027/paris/ to https://conference2027.iiif.io/
+        url = f'{self.baseurl}/event/2027/paris/'
+        dest = 'https://conference2027.iiif.io/'
+        self.checkRedirect(url, dest, True, target_code=301)
+
 if __name__ == '__main__':
     baseurl = 'http://localhost:5000'
     if len(sys.argv) == 2:
